@@ -1,4 +1,5 @@
 
+
 # Code for "Holistic Physics Solver" (ICML 2025)
 
 We provide the experimental code for both **structured meshes** (Darcy Flow, Navier-Stokes, Airfoil, Plasticity) and **irregular meshes** (Irregular Darcy Flow, Composite, Pipe Turbulence, BloodFlow, Heat Transfer).
@@ -13,7 +14,7 @@ conda activate HPM
 
 Install required packages with the following commands:
 ```
-pip install -r requirement.txt
+pip install -r requirements.txt
 ```
 
 ## Data Preparation
